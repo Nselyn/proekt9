@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ятай — японский стритфуд</title>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&amp;family=M+PLUS+Rounded+1c:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="hero">
+    <video class="hero-video" src="video.mp4" autoplay muted loop playsinline></video>
+    <div class="topbar">
+      <a class="logo" href="#">Ятай 屋台</a>
+      <button class="burger" type="button" aria-expanded="false"
+        aria-controls="menu">Меню</button>
+      <nav id="menu" class="menu">
+        <ul>
+          <li class="dropdown">
+            <a href="#food">Кухня</a>
+            <ul class="submenu">
+              <li><a href="#food">Рамен</a></li>
+              <li><a href="#gyoza">Гёдза</a></li>
+              <li><a href="#food">Такояки</a></li>
+              <li><a href="#food">Якитори</a></li>
+              <li><a href="#food">Тайяки</a></li>
+            </ul>
+          </li>
+          <li><a href="#gallery">Галерея</a></li>
+          <li><a href="#contact">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="hero-text">
+      <h1>Уличная еда Японии, прямо с огня</h1>
+      <a class="button" href="#contact">Связь с нами</a>
+    </div>
+  </header>
+  <main>
+    <section id="food" class="section">
+      <h2>Что готовим</h2>
+      <div class="cards">
+        <article><img class="wide" src="img/ramen.jpg" alt="Рамен"><h3>Рамен</h3>
+          <p>Наваристый бульон, лапша, свинина и яйцо.</p><p>550 ₽</p></article>
+        <article><img class="wide" src="img/takoyaki.jpg" alt="Такояки"><h3>Такояки</h3>
+          <p>Шарики из теста с осьминогом и соусом.</p><p>390 ₽</p></article>
+        <article><img class="wide" src="img/yakitori.jpg" alt="Якитори"><h3>Якитори</h3>
+          <p>Куриные шашлычки на углях в соусе тарэ.</p><p>320 ₽</p></article>
+        <article><img class="wide" src="img/taiyaki.jpg" alt="Тайяки"><h3>Тайяки</h3>
+          <p>Сладкая вафельная рыбка с начинкой.</p><p>250 ₽</p></article>
+      </div>
+    </section>
+    <section id="gyoza" class="section">
+      <h2>Гёдза</h2>
+      <p>Японские пельмени из тонкого теста. Жарим их до хрустящего донышка,
+        затем доводим под крышкой на пару. Подаём с соевым соусом, рисовым
+        уксусом и острым маслом. Порция — 6 штук.</p>
+      <img class="wide" src="img/gyoza.jpg" alt="Гёдза">
+      <div class="cards">
+        <article><h3>Со свининой</h3>
+          <p>Свинина, капуста, чеснок и имбирь.</p><p>390 ₽</p></article>
+        <article><h3>С креветкой</h3>
+          <p>Креветка и зелёный лук.</p><p>450 ₽</p></article>
+        <article><h3>Овощные</h3>
+          <p>Капуста, шиитаке и морковь.</p><p>340 ₽</p></article>
+      </div>
+    </section>
+    <section id="gallery" class="section">
+      <h2>Галерея</h2>
+      <div class="slider">
+        <figure class="slide active"><img class="wide" src="img/ramen-chicken.jpg" alt="Рамен с курицей в панировке">
+          <figcaption>Рамен с курицей в панировке</figcaption></figure>
+        <figure class="slide"><img class="wide" src="img/gyoza-steamed.jpg" alt="Гёдза на пару с соевым соусом">
+          <figcaption>Гёдза на пару с соевым соусом</figcaption></figure>
+        <figure class="slide"><img class="wide" src="img/takoyaki.jpg" alt="Горячие такояки">
+          <figcaption>Горячие такояки</figcaption></figure>
+        <figure class="slide"><img class="wide" src="img/yakitori-negi.jpg" alt="Якитори с луком-пореем">
+          <figcaption>Якитори с луком-пореем</figcaption></figure>
+        <figure class="slide"><img class="wide" src="img/taiyaki.jpg" alt="Тайяки навынос">
+          <figcaption>Тайяки навынос</figcaption></figure>
+      </div>
+      <button class="button prev" type="button">Назад</button>
+      <button class="button next" type="button">Вперёд</button>
+    </section>
+    <section id="contact" class="section">
+      <h2>Забронировать стол</h2>
+      <form id="form" action="https://formspree.io/f/YOUR_ID" method="post">
+        <label>Имя <input name="name" required></label>
+        <label>Телефон <input name="phone" type="tel" required></label>
+        <label>E-mail <input name="email" type="email" required></label>
+        <label>Дата, время и число гостей
+          <textarea name="message" rows="4"></textarea></label>
+        <label class="check">
+          <input type="checkbox" name="agree" required>
+          Согласен на обработку данных
+        </label>
+        <button class="button" type="submit">Отправить заявку</button>
+        <p id="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="section">© 2026 Ятай. Ежедневно с 12:00 до 23:00</footer>
+</body>
+</html>
